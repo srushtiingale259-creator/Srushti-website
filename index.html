@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Srushti ❤️ Akshay | A Beautiful Beginning</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Georgia, serif;
+  background: #fff5f2;
+  color: #642c38;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 15px;
+  background: linear-gradient(135deg,#5c142f,#a53b57,#e4a16e);
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.small {
+  letter-spacing: 4px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: clamp(38px,10vw,65px);
+  margin: 25px 0;
+  color: #ffe6ae;
+  animation: appear 2s ease;
+}
+
+.heart {
+  font-size: 45px;
+  animation: beat 1s infinite;
+}
+
+@keyframes beat {
+  50% { transform: scale(1.25); }
+}
+
+@keyframes appear {
+  from {opacity:0;transform:translateY(30px);}
+  to {opacity:1;transform:translateY(0);}
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.btn {
+  margin-top: 25px;
+  padding: 14px 28px;
+  background: #ffe6ae;
+  color: #70263e;
+  border: none;
+  border-radius: 30px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+section {
+  padding: 65px 20px;
+}
+
+h2 {
+  color: #9c3b57;
+  font-size: 29px;
+  margin-bottom: 22px;
+}
+
+.card {
+  background: white;
+  padding: 30px 20px;
+  border-radius: 22px;
+  max-width: 500px;
+  margin: 20px auto;
+  box-shadow: 0 8px 30px #9d536222;
+  line-height: 1.9;
+}
+
+.names {
+  font-size: 29px;
+  color: #a43c5c;
+  margin: 15px;
+}
+
+.number {
+  font-size: 65px;
+  color: #c18a39;
+  font-weight: bold;
+}
+
+.gold {
+  background: linear-gradient(135deg,#fff0d1,#f9d6d5);
+}
+
+.message {
+  font-size: 18px;
+  line-height: 2;
+}
+
+footer {
+  background: #5c142f;
+  color: white;
+  padding: 35px 15px;
+  line-height: 2;
+}
+
+.petal {
+  position: fixed;
+  top: -20px;
+  z-index: 10;
+  pointer-events: none;
+  animation: fall linear forwards;
+}
+
+@keyframes fall {
+  to {
+    transform: translateY(110vh) rotate(500deg);
+    opacity: 0;
+  }
+}
+
+#surprise {
+  display: none;
+  margin-top: 20px;
+  font-size: 19px;
+  line-height: 1.8;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+  <div class="small">A BEAUTIFUL BEGINNING</div>
+  <div class="heart">💍</div>
+
+  <h1>Srushti<br>&<br>Akshay</h1>
+
+  <p>
+    दोन मनं... एक सुंदर नातं...<br>
+    आणि आयुष्यभराच्या सोबतीची सुरुवात ❤️
+  </p>
+
+  <button class="btn"
+  onclick="document.getElementById('story').scrollIntoView({behavior:'smooth'})">
+    Explore Our Story ↓
+  </button>
+</div>
+
+<section id="story">
+  <h2>💖 A Special Journey</h2>
+
+  <div class="card">
+    <div class="names">Srushti ❤️ Akshay</div>
+
+    काही नाती खूप सुंदर असतात.<br>
+    कारण ती फक्त दोन व्यक्तींना नाही,<br>
+    तर दोन कुटुंबांनाही एकत्र आणतात.
+
+    <br><br>
+    आजपासून एका सुंदर प्रवासाची सुरुवात झाली आहे.
+  </div>
+</section>
+
+<section class="gold">
+  <h2>🎉 Two Months of Happiness</h2>
+
+  <div class="card">
+    <div class="number">02</div>
+    <h3>Beautiful Months</h3>
+
+    सुपारीच्या त्या सुंदर क्षणाला<br>
+    आज दोन महिने पूर्ण झाले!
+
+    <br><br>
+    प्रत्येक दिवस आनंदाचा,<br>
+    प्रत्येक क्षण आठवणींचा! ❤️
+  </div>
+</section>
+
+<section>
+  <h2>💌 A Special Wish</h2>
+
+  <div class="card message">
+    प्रिय सृष्टी आणि अक्षय,
+
+    तुमच्या आयुष्यातील हा नवीन प्रवास
+    प्रेमाने, विश्वासाने आणि आनंदाने
+    भरलेला असो.
+
+    एकमेकांच्या स्वप्नांना साथ द्या,
+    प्रत्येक सुख-दुःखात सोबत राहा.
+
+    तुमच्या नात्यातील गोडवा असाच
+    आयुष्यभर टिकून राहो.
+
+    तुमच्या सुंदर भविष्यासाठी
+    मनःपूर्वक शुभेच्छा! 🌹
+  </div>
+</section>
+
+<section class="gold">
+  <h2>🎁 A Little Surprise</h2>
+
+  <div class="card">
+    <p>तुमच्यासाठी एक छोटीशी खास भेट!</p>
+
+    <button class="btn" onclick="showSurprise()">
+      Open Surprise ❤️
+    </button>
+
+    <div id="surprise">
+      ✨ Congratulations! ✨<br>
+      Srushti ❤️ Akshay<br><br>
+
+      तुमची जोडी अशीच हसत राहो,<br>
+      तुमचं आयुष्य आनंदाने फुलत राहो! 💍
+
+      <br><br>
+      Best Wishes Forever! 🌹
+    </div>
+  </div>
+</section>
+
+<footer>
+  Made with ❤️ and Best Wishes
+
+  <h2 style="color:#ffe6ae;margin:10px">
+    Srushti & Akshay
+  </h2>
+
+  A New Journey Begins... 💍
+</footer>
+
+<script>
+function showSurprise() {
+  document.getElementById("surprise").style.display = "block";
+
+  for(let i=0;i<25;i++) {
+    setTimeout(createPetal,i*80);
+  }
+}
+
+function createPetal() {
+  const p = document.createElement("div");
+  p.className = "petal";
+  p.innerHTML = ["🌸","🌹","✨","❤️"][
+    Math.floor(Math.random()*4)
+  ];
+
+  p.style.left = Math.random()*100+"vw";
+  p.style.animationDuration = (3+Math.random()*4)+"s";
+  p.style.fontSize = (15+Math.random()*20)+"px";
+
+  document.body.appendChild(p);
+  setTimeout(()=>p.remove(),7000);
+}
+
+setInterval(createPetal,700);
+</script>
+
+</body>
+</html>
